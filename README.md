@@ -7,8 +7,8 @@ materials, and Terran ones from Commonwealth materials, in the base game and eve
 
 **Install:** subscribe on the
 [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3824234576). Without
-Steam, download the zip from
-[GitHub Releases](https://github.com/vanillax-dev/cross-build/releases/latest) and extract it into
+Steam, download
+[cross_build.zip](https://github.com/vanillax-dev/cross-build/releases/latest/download/cross_build.zip) and extract it into
 the X4 `extensions` folder, so that you get `extensions/cross_build/content.xml`. Use one or the
 other, not both.
 
