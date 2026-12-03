@@ -1,0 +1,15 @@
+# Python caches (no tooling lives here, but keep them out)
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Packed release builds and staging
+ext_*.cat
+ext_*.dat
+dist/
+*.zip
+
+# Local settings and secrets
+local.config.json
+.env
+.env.*

@@ -1,0 +1,14 @@
+# Git hooks run under sh; CRLF line endings break them.
+.githooks/* text eol=lf
+
+# Binary files: never convert line endings or diff as text.
+*.png binary
+*.cat binary
+*.dat binary
+*.zip binary
+
+# Mod files keep LF on checkout: the release stager checks the exact bytes tested in game.
+*.xml text eol=lf
+*.md text eol=lf
+# content.xml is the file WorkshopTool wrote on the 1.01 update (CRLF line endings): keep its published bytes.
+/content.xml -text
