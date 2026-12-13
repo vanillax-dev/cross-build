@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.2 (unreleased)
+## 1.0.2 (2026-12-13)
 - The GitHub download now works without Steam.
 
 ## 1.01 (2026-10-30)
